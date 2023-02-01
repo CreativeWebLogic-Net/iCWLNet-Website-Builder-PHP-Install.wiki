@@ -1,2 +1,4 @@
 Welcome to the bcms-php-install wiki!
-Its a beta that lets you install a Content Management System from my server into your website server.
+
+Our iCWLNet wiki is on this domain:- http://wiki.icwl.me/doku.php?id=start
+You can log in/register for free to view the wiki.
